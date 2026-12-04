@@ -1,4 +1,4 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/yukawa-syk-continuum-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24366469>
 
@@ -13,9 +13,9 @@ How high can the linearized pairing scale rise in the regularized infinite-band 
 | Strict ceiling at finite coupling; the strong-coupling limit reaches it | Regularized infinite-band saddle; $N=\infty$ | proved | Theorem 1 |
 | $0.0407176402<C_1/(2\pi)<0.0407176581$ | Conditional on the companion certificate's analytic tail proof | conditional | Appendix C |
 
-Research record: [A sharp bound on pair formation in the continuum Yukawa-SYK saddle](https://supermatics.io/research/yukawa-syk-continuum).
+Research record: [A sharp bound on pair formation in the continuum Yukawa-SYK saddle](https://doi.org/10.5281/zenodo.24366469).
 
-Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
 
 This repository accompanies the preprint [A sharp bound on pair formation in the continuum Yukawa–SYK saddle](https://doi.org/10.5281/zenodo.24366469). The archived software release is [10.5281/zenodo.24366471](https://doi.org/10.5281/zenodo.24366471). The DOI links resolve after the records are published. The interval for the gamma-model constant relies on a companion certificate, [10.5281/zenodo.24366341](https://doi.org/10.5281/zenodo.24366341), whose pinned sources are bundled here in `gamma/`.
 
