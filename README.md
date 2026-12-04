@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24366469>
-
 # Replay supplement for a sharp bound on pair formation in the continuum Yukawa–SYK saddle
+
+Check the finite enclosure for a linear pairing ceiling in the stated continuum Yukawa–SYK saddle.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Replay and mutant checks](#replay)
+
 
 How high can the linearized pairing scale rise in the regularized infinite-band continuum Yukawa--SYK saddle? This paper proves that the scale stays below a fixed ceiling at every finite coupling and approaches that ceiling as coupling grows without bound. The result concerns a linear instability at $N=\infty$, not an equilibrium transition temperature, a transition in any material, or phase coherence at finite $N$.
 
@@ -96,3 +99,5 @@ AI agents contributed proofs, certificates, code, Lean sources and manuscript dr
 For citation, see the associated Zenodo records: [A sharp bound on pair formation in the continuum Yukawa-SYK saddle](https://doi.org/10.5281/zenodo.24366469); [Replay supplement for a sharp bound on pair formation in the continuum Yukawa-SYK saddle](https://doi.org/10.5281/zenodo.24366471).
 
 See [CITATION.cff](CITATION.cff) for citation metadata.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
